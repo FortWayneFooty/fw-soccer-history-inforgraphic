@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Summit City's Soccer Story</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#003F5C] uppercase tracking-wide">The Summit City's Soccer Story</h1>
+            <p class="text-lg text-slate-600 mt-2">A history of the beautiful game in Fort Wayne, Indiana</p>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12 items-center">
+            <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+                <p class="text-8xl font-black text-[#FF6361]">95+</p>
+                <p class="text-2xl font-bold text-slate-700 mt-2">Years of Soccer History</p>
+                <p class="text-slate-500 mt-1">From immigrant roots to a modern professional club.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+                 <p class="text-8xl font-black text-[#FFA600]">5,000+</p>
+                <p class="text-2xl font-bold text-slate-700 mt-2">Youth Players Today</p>
+                <p class="text-slate-500 mt-1">A thriving community fostering the next generation of talent.</p>
+            </div>
+        </section>
+
+        <section class="mb-12">
+             <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center mb-6 text-[#003F5C]">A Timeline of Fort Wayne Soccer</h2>
+                <div class="relative wrap overflow-hidden p-4 h-full">
+                    <div class="border-2-2 absolute border-opacity-20 border-gray-700 h-full border" style="left: 50%"></div>
+                    
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline">
+                        <div class="order-1 w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-[#003F5C] shadow-xl w-12 h-12 rounded-full">
+                            <h1 class="mx-auto font-semibold text-lg text-white">1927</h1>
+                        </div>
+                        <div class="order-1 bg-[#003F5C] rounded-lg shadow-xl w-5/12 px-6 py-4">
+                            <h3 class="font-bold text-white text-xl">The Foundation</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-200">The Fort Wayne Sport Club is founded by German immigrants, establishing the roots of organized soccer in the city.</p>
+                        </div>
+                    </div>
+
+                    <div class="mb-8 flex justify-between flex-row-reverse items-center w-full left-timeline">
+                        <div class="order-1 w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-[#58508D] shadow-xl w-12 h-12 rounded-full">
+                            <h1 class="mx-auto text-white font-semibold text-lg">1986</h1>
+                        </div>
+                        <div class="order-1 bg-[#58508D] rounded-lg shadow-xl w-5/12 px-6 py-4">
+                            <h3 class="font-bold text-white text-xl">Pro Soccer Arrives</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-200">The Fort Wayne Flames join the AISA, bringing exciting professional indoor soccer to the Memorial Coliseum.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline">
+                        <div class="order-1 w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-[#BC5090] shadow-xl w-12 h-12 rounded-full">
+                            <h1 class="mx-auto font-semibold text-lg text-white">2002</h1>
+                        </div>
+                        <div class="order-1 bg-[#BC5090] rounded-lg shadow-xl w-5/12 px-6 py-4">
+                            <h3 class="font-bold text-white text-xl">The Beasley Effect</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-200">Hometown hero DaMarcus Beasley stars for the USA in the FIFA World Cup, inspiring a generation of local players.</p>
+                        </div>
+                    </div>
+
+                    <div class="mb-8 flex justify-between flex-row-reverse items-center w-full left-timeline">
+                        <div class="order-1 w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-[#FFA600] shadow-xl w-12 h-12 rounded-full">
+                            <h1 class="mx-auto text-white font-semibold text-lg">2020</h1>
+                        </div>
+                        <div class="order-1 bg-[#FFA600] rounded-lg shadow-xl w-5/12 px-6 py-4">
+                            <h3 class="font-bold text-white text-xl">A New Era Begins</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-200">Fort Wayne FC is founded, co-owned by DaMarcus Beasley, launching the city into the modern national soccer landscape.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-1 text-[#003F5C]">The Pioneers: Fort Wayne Sport Club</h3>
+                <p class="text-slate-600 mb-4">The entire history of soccer in the city rests on the foundation built by the Fort Wayne Sport Club in 1927. For decades, it was the sole hub for the sport, fostering a passionate community and keeping the game alive long before its mainstream popularity.</p>
+                <div class="chart-container h-64 md:h-80">
+                    <canvas id="longevityChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-1 text-[#58508D]">When Pro Soccer Ignited The City</h3>
+                 <p class="text-slate-600 mb-4">In the 1980s, the Fort Wayne Flames proved the city was ready for professional soccer. Their fast-paced indoor games at the Coliseum captured the imagination of the city and introduced thousands of new fans to the sport, demonstrating a viable market for the game.</p>
+                <div class="chart-container h-64 md:h-80">
+                    <canvas id="flamesAttendanceChart"></canvas>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-1 text-center text-[#BC5090]">The Player Who Changed Everything: DaMarcus Beasley</h3>
+                <p class="text-slate-600 mb-6 text-center max-w-3xl mx-auto">No single person has had a greater impact on Fort Wayne soccer than DaMarcus Beasley. Rising from the local Citadel youth club to become a global star, he proved that a player from the Summit City could reach the absolute pinnacle of the sport.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+                    <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-5xl font-black text-[#BC5090]">4</p>
+                        <p class="text-xl font-semibold text-slate-700">FIFA World Cups</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-5xl font-black text-[#BC5090]">126</p>
+                        <p class="text-xl font-semibold text-slate-700">USMNT Appearances</p>
+                    </div>
+                     <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-5xl font-black text-[#BC5090]">7</p>
+                        <p class="text-xl font-semibold text-slate-700">Countries Played In</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-1 text-center text-[#FFA600]">The Modern Game & Path to Pro</h3>
+                <p class="text-slate-600 mb-6 text-center max-w-3xl mx-auto">Today, Fort Wayne FC provides a clear pathway for aspiring local talent. As part of USL League Two, the club is a crucial stepping stone between elite youth/college play and a professional career, connecting Fort Wayne to the national soccer pyramid.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 text-center">
+                    <div class="p-4 bg-slate-100 rounded-lg w-full md:w-1/4">
+                        <p class="text-4xl">⚽</p>
+                        <h4 class="font-bold text-lg text-[#003F5C]">Youth Clubs</h4>
+                        <p class="text-sm text-slate-500">St. Joe Soccer, C3 sports, FWSC, and FW United.</p>
+                    </div>
+                    <div class="text-4xl font-bold text-slate-400">→</div>
+                     <div class="p-4 bg-[#FFA600] text-white rounded-lg w-full md:w-1/3 shadow-lg">
+                        <p class="text-4xl">🏆</p>
+                        <h4 class="font-bold text-lg">Fort Wayne FC</h4>
+                        <p class="text-sm opacity-80">USL League Two (Pre-Professional)</p>
+                    </div>
+                     <div class="text-4xl font-bold text-slate-400">→</div>
+                     <div class="p-4 bg-slate-800 text-white rounded-lg w-full md:w-1/4">
+                        <p class="text-4xl">⭐</p>
+                        <h4 class="font-bold text-lg">Professional Leagues</h4>
+                        <p class="text-sm opacity-80">USL Championship, MLS, Europe</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Gemini API Section -->
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6 md:p-8 text-center mt-8">
+                <h3 class="text-2xl font-bold mb-4 text-[#FF6361]">Fort Wayne Soccer Fun Facts</h3>
+                <p id="funFact" class="text-lg text-slate-700 mb-4 min-h-[40px] flex items-center justify-center">Click the button below to learn a new fun fact about Fort Wayne's soccer history.</p>
+                <button id="generateFactBtn" class="bg-[#003F5C] hover:bg-[#58508D] text-white font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 shadow-md">
+                    ✨ Generate Fun Fact
+                </button>
+            </div>
+            
+        </main>
+
+        <footer class="text-center mt-12">
+            <p class="text-slate-500">The future of soccer in Fort Wayne is bright, built on a rich history and a passionate community.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const brilliantBlues = {
+            darkBlue: '#003F5C',
+            purple: '#58508D',
+            pink: '#BC5090',
+            red: '#FF6361',
+            orange: '#FFA600',
+            slate100: 'rgb(241 245 249)',
+            slate500: 'rgb(100 116 139)',
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+              return label.join(' ');
+            } else {
+              return label;
+            }
+        };
+
+        const wrapLabel = (label) => {
+            const maxLength = 16;
+            if (label.length <= maxLength) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine += ' ' + word;
+                }
+            }
+            lines.push(currentLine.trim());
+            return lines.filter(line => line.length > 0);
+        };
+
+        const longevityCtx = document.getElementById('longevityChart').getContext('2d');
+        new Chart(longevityCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Foundational Years (Pre-2020)', 'Modern Pro Era (2020+)'],
+                datasets: [{
+                    label: 'Years',
+                    data: [93, 5],
+                    backgroundColor: [brilliantBlues.darkBlue, brilliantBlues.orange],
+                    borderColor: brilliantBlues.slate100,
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                },
+                cutout: '70%'
+            }
+        });
+
+        const flamesAttendanceCtx = document.getElementById('flamesAttendanceChart').getContext('2d');
+        const attendanceLabels = ['Fort Wayne Flames (Avg)', 'Komets Hockey (Avg)', 'Local HS Football (Championship)'].map(wrapLabel);
+        new Chart(flamesAttendanceCtx, {
+            type: 'bar',
+            data: {
+                labels: attendanceLabels,
+                datasets: [{
+                    label: 'Estimated Average Attendance (1980s)',
+                    data: [4174, 7800, 5500],
+                    backgroundColor: [
+                        brilliantBlues.purple,
+                        brilliantBlues.darkBlue,
+                        brilliantBlues.orange
+                    ],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                         grid: {
+                            display: false
+                        }
+                    },
+                    y: {
+                         grid: {
+                            display: false
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        // Gemini API Fun Fact Generation
+        const generateFactBtn = document.getElementById('generateFactBtn');
+        const funFactEl = document.getElementById('funFact');
+
+        generateFactBtn.addEventListener('click', async () => {
+            funFactEl.innerText = 'Generating a fun fact...';
+            generateFactBtn.disabled = true;
+
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            const userPrompt = "Generate a single, interesting, and concise fun fact about the history of soccer in Fort Wayne, Indiana. Ensure the fact is accurate and includes a specific detail, such as a name, year, or event.";
+            const systemPrompt = "You are a professional historian and expert on Fort Wayne soccer. Provide the requested fun fact in a friendly and engaging tone, as a single sentence or two. Do not provide a title for the fact, and do not use lists or bullet points. The fact should be based on real-world, verifiable information.";
+
+            const payload = {
+                contents: [{ parts: [{ text: userPrompt }] }],
+                tools: [{ "google_search": {} }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                // Log the API key to see what is being used
+                console.log("Using API Key:", apiKey ? "Provided by environment" : "Empty string");
+                
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    if (response.status === 401) {
+                        throw new Error("API Key or permissions error. The Gemini API returned a 401 Unauthorized status. This may indicate an invalid API key.");
+                    } else {
+                        throw new Error(`API error: ${response.status} ${response.statusText}`);
+                    }
+                }
+
+                const result = await response.json();
+                const candidate = result?.candidates?.[0];
+
+                if (candidate && candidate.content?.parts?.[0]?.text) {
+                    const text = candidate.content.parts[0].text;
+                    funFactEl.innerText = text;
+                } else {
+                    funFactEl.innerText = "Sorry, I couldn't generate a fact right now. Please try again.";
+                    console.error("Unexpected API response structure:", result);
+                }
+
+            } catch (error) {
+                funFactEl.innerText = "Failed to generate a fact. Please check the console for errors.";
+                console.error("Error calling Gemini API:", error);
+            } finally {
+                generateFactBtn.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
